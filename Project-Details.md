@@ -1,0 +1,28 @@
+Welcome to the RoboticArmRaspPi!
+This project
+* Runs on a Raspberry Pi python program
+* Uses servos to move
+* Incorporates a breadboard for wiring
+* Senses color using a TCS3200(230) Color Sensor Module
+
+
+We took the Robotic arm from the Adeept Robotic Arm kit 
+
+
+![Robotic arm](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/207e9dc2-f77e-41b8-98d4-25f071ee7d21)
+
+Other materials used in addition to the arm are listed in the image below
+![image](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/f16c759a-a06d-4c9a-af00-050762f3c0e4)
+
+We used the MonkMakes Servo board to power the servos separately from the Raspberry Pi to prevent them drawing too much voltage from the raspberry pi. 
+![image](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/05dbe90f-c71e-4479-8f99-9e709564d52e) 
+![image](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/d4e07772-39b1-4d95-9678-3bfba800ad4c)
+
+https://monkmakes.com/servosix
+We used the TSC3200 Color sensor module which uses Power: 2.7V to 5.5V and has 4 filters 
+![image](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/304c768a-3cfa-4b08-97d4-0e959d5d85b1)  
+![image](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/d59569e5-026f-4e0d-b9ff-d283d767e124)
+
+
+
+
