@@ -23,6 +23,14 @@ We used the TSC3200 Color sensor module which uses Power: 2.7V to 5.5V and has 4
 ![image](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/304c768a-3cfa-4b08-97d4-0e959d5d85b1)  
 ![image](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/d59569e5-026f-4e0d-b9ff-d283d767e124)
 
+The data from the sensor is read into the program via serial.
+![serial](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/e6597bf0-330e-40f2-8470-d8f4ac09aa7f)
+
+The wires are connected from the raspberry pi, through leds, and to the servo six board. 
+![fggb](https://github.com/Ange1icaaa/RoboticArmRaspPi/assets/172532745/c737f9f4-a140-4e9d-847f-8a2e47ce27dc)
+
+Here is a video of the project running during tests. https://youtube.com/shorts/4ziPwt8gj_o?feature=share
+
 
 
 
